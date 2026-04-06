@@ -1,0 +1,24 @@
+{
+  "name": "early-supporter-reward-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local prototype for the Early Supporter Reward DApp",
+  "scripts": {
+    "ganache": "ganache --wallet.mnemonic \"test test test test test test test test test test test junk\" --wallet.totalAccounts 30 --wallet.defaultBalance 1000 --chain.chainId 1337 --chain.networkId 1337 --server.host 127.0.0.1 --server.port 8545",
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --network development",
+    "migrate:reset": "truffle migrate --network development --reset",
+    "test": "truffle test --network development",
+    "sync:abi": "cp build/contracts/EarlySupporterReward.json client/src/abi/EarlySupporterReward.json",
+    "client:dev": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "ganache": "^7.9.2",
+    "solc": "^0.8.20",
+    "truffle": "^5.11.5"
+  }
+}
